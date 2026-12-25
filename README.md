@@ -1,9 +1,5 @@
-# 3x3 PLL Algorithms
+# 3x3 CFOP
 
-All 21 PLL cases for the 3x3 cube, with 2D and rotatable 3D diagrams, learned-case tracking and a case picker with optional live camera scanning.
+Static pages for the CFOP method: overview and cross, F2L (41), 2-look OLL, full OLL (57), 2-look PLL and full PLL (21) with 2D/3D diagrams and optional camera scanning.
 
-The whole site is `index.html`, with no build step or dependencies.
-
-## Publish with GitHub Pages
-
-Settings > Pages > Deploy from a branch > `main` / `(root)`.
+No build step or dependencies. Published with GitHub Pages from `main` / `(root)`.
